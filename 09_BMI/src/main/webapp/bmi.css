@@ -1,0 +1,109 @@
+@charset "UTF-8";
+
+/* 전체 배경 */
+body{
+    background: linear-gradient(135deg,#ffe6f2,#e6f7ff);
+    font-family: "맑은 고딕";
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+/* 입력창 카드 */
+form{
+    background:white;
+    padding:40px;
+    width:330px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+/* 결과 카드 */
+.card{
+    background:white;
+    padding:40px;
+    width:350px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+/* 제목 */
+h2{
+    color:#ff6fa5;
+    margin-bottom:25px;
+}
+
+/* 입력 영역 */
+form div{
+    margin:12px 0;
+    font-size:14px;
+    text-align:left;
+}
+
+/* 입력창 */
+input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:12px;
+    border:1px solid #ffd6e7;
+    outline:none;
+    font-size:14px;
+    transition:0.2s;
+}
+
+/* 클릭 효과 */
+input:focus{
+    border:1px solid #ff8fb6;
+    box-shadow:0 0 5px rgba(255,143,182,0.5);
+}
+
+/* 파일 업로드 */
+input[type=file]{
+    border:none;
+}
+
+/* 버튼 */
+button{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(45deg,#ff8fb6,#ff6fa5);
+    color:white;
+    font-weight:bold;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.25s;
+}
+
+/* 버튼 hover */
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* 결과창 row 정렬 */
+.row{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+    border-bottom:1px solid #f2f2f2;
+    font-size:15px;
+}
+
+/* 마지막 줄 border 제거 */
+.row:last-of-type{
+    border:none;
+}
+
+/* 결과 이미지 */
+#img{
+    border-radius:15px;
+    margin-bottom:10px;
+}

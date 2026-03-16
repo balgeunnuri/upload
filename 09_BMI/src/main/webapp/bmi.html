@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="bmi.css">
+</head>
+<body>
+
+<form  id="myForm" action="bmi.jsp" method="post" enctype="multipart/form-data">
+
+
+<div> <h2> BMI 검사 </h2></div>
+<div>이름 <input type="text" name="name" minlength="2" required="required" placeholder="필수, 2글자 이상"> </div>
+<div>키(CM) <input type="number" name="height" min="100" step="0.1" required="required" placeholder="3자리 이상, 숫자만"></div>
+<div>체중(KG) <input type="number" name="weight" step="0.1" required="required" placeholder="숫자만, 공백X"></div>
+
+<div>
+<div>사진</div>
+<input type="file" name="imgFile">
+</div>
+
+<div><button name="result">계산</button> </div>
+
+
+</form>
+
+</body>
+</html>

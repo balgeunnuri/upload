@@ -1,0 +1,29 @@
+package com.benr.servlet;
+
+import java.io.IOException;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+
+// 어노테이션 주의사항
+// 1. 복붙해도 저건 안 바꿔줌. 수동처리
+//2. refactor 해도 안 바꿔줌.
+
+@WebServlet("/bbbb")
+public class BB extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+
+   
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		System.out.println("BB진입");
+		response.getWriter().append("Served at: ").append(request.getContextPath());
+	}
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		doGet(request, response);
+	}
+
+}
